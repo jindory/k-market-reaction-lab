@@ -33,7 +33,13 @@ const data=[
 {"id":"samsung","category":"기업·콘텐츠","date":"2024.07.05","title":"삼성전자 시장 예상 웃도는 실적","headline":"실적 자체가 시장 기대를 넘어섰다.","icon":"📊","desc":"삼성전자가 2024년 2분기 영업이익 10조 원대의 잠정 실적을 발표하면서 시장 예상치를 상회했습니다.","chain":["예상 웃도는 실적 발표","이익 전망 재평가","삼성전자 상승"],"metrics":[{"name":"삼성전자","value":"+2.96%","tone":"up","basis":"7월 5일 종가 · 87,100원 · 전일 대비","n":2.96}],"insight":"이름이나 밈과 달리 영업이익이라는 기업의 직접적인 지표가 주목받은 사례입니다. 다른 시장 요인도 동시에 영향을 미칠 수 있습니다.","sources":[["연합뉴스 · 2024년 7월 5일","https://www.yna.co.kr/view/AKR20240705106300008"]]}
 ];
 const cats=["전체","이름·밈","회동·인맥","정책·수요","기대·실망","기업·콘텐츠"];
-let cat="전체",query="",selected=data.find(x=>x.id===location.hash.slice(1))?.id||"sam";
+// Sort archive cases by the first reported date. Month-only dates use day zero.
+const dateOrder=date=>{
+  const m=date.match(/^(\d{4})\.(\d{2})(?:\.(\d{2}))?/);
+  return m?Number(m[1])*10000+Number(m[2])*100+Number(m[3]||0):0;
+};
+data.sort((a,b)=>dateOrder(b.date)-dateOrder(a.date));
+let cat="전체",query="",selected=data.find(x=>x.id===location.hash.slice(1))?.id||data[0]?.id;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const visible=()=>data.filter(x=>(cat==="전체"||x.category===cat)&&(!query||[x.title,x.headline,x.desc,x.category,x.date,...x.metrics.map(m=>m.name),...x.chain,x.insight].join(" ").toLowerCase().includes(query.toLowerCase())));
