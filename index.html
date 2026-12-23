@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="실제 국내 증시 사례로 살펴보는 뉴스와 테마주 반응. 제작 원화채굴중인 로로.">
+<title>국장반응실 — 국장은 왜 이럴까?</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="./" aria-label="국장반응실 홈"><span class="logo"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect x="1" y="1" width="34" height="34" rx="10" fill="#27282C" stroke="#404149"/><path d="M7 24l7-8 6 5 9-12" stroke="#FE4C65" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M23 9h6v6" stroke="#FE4C65" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span> 국장반응실</a>
+    <div class="top-right"><span class="history-tag">실제 사례 아카이브</span><button class="share" id="share" type="button">공유 <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 15V3m-4 4 4-4 4 4M5 13v7h14v-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+  </div>
+</header>
+<main class="wrap">
+<section class="intro">
+  <div class="intro-text"><p class="eyebrow">K-MARKET REACTION LAB</p><h1>국장은 왜<br>이럴<span class="accent">까?</span></h1><p class="intro-desc">샘 올트먼이 오면 샘표가 오르고, 태풍 노루가 오면 노루페인트가 오른다?<br class="desktop"> 실제 뉴스와 주가 사례로 살펴보는 국장의 연상 작용.</p></div>
+  <div class="hero-chart" aria-hidden="true"><div class="chart-label">NOT A FORECAST</div><svg viewBox="0 0 420 190" preserveAspectRatio="xMidYMid meet"><defs><linearGradient id="chart" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fe4c65" stop-opacity=".24"/><stop offset="1" stop-color="#fe4c65" stop-opacity="0"/></linearGradient></defs><path d="M0 55H420M0 100H420M0 145H420M65 0V180M140 0V180M215 0V180M290 0V180M365 0V180" stroke="#292a2e" stroke-width="1"/><path d="M0 153 24 145 41 152 63 128 96 141 115 107 136 114 159 89 179 105 208 48 228 82 247 73 263 109 284 63 305 76 330 30 348 47 371 19 396 41 420 8V180H0Z" fill="url(#chart)"/><path d="M0 153 24 145 41 152 63 128 96 141 115 107 136 114 159 89 179 105 208 48 228 82 247 73 263 109 284 63 305 76 330 30 348 47 371 19 396 41 420 8" fill="none" stroke="#fe4c65" stroke-width="2.6" stroke-linejoin="round"/><circle cx="208" cy="48" r="5" fill="#fe4c65" stroke="#151617" stroke-width="3"/><circle cx="330" cy="30" r="5" fill="#fe4c65" stroke="#151617" stroke-width="3"/></svg><div class="chart-caption">뉴스 → 연상 → 시장 반응 <span>개념도 · 실제 지수 아님</span></div></div>
+</section>
+<section class="explorer" aria-label="사례 탐색">
+  <div class="explorer-top">
+    <div><h2>상황을 골라보세요.</h2><p>어떤 연결로 주가가 움직였는지 확인할 수 있어요.</p></div>
+    <label class="search-box"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.7"/><path d="m15.5 15.5 4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><input id="search" type="search" placeholder="뉴스·종목·키워드 검색" aria-label="뉴스, 종목, 키워드 검색"></label>
+  </div>
+  <div id="filters" class="filters" role="group" aria-label="사례 유형 필터"></div>
+  <div class="workspace"><aside class="case-list"><div class="list-title"><span>상황 목록</span><span id="count"></span></div><div id="cases"></div></aside><article id="detail" class="detail" aria-live="polite"></article></div>
+</section>
+<section class="method">
+  <div><h2>같은 상승, 서로 다른 이유.</h2><p>사업 수혜 기대와 우연한 이름 연상은 구분해야 합니다.</p></div>
+  <div class="method-grid">
+    <div><span class="mini-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M3 20V9h7v11M10 20V4h11v16M1 20h22M14 8h3m-3 4h3m-3 4h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><h3>실적·정책 기대</h3><p>정책, 수요 변화가 향후 매출이나 수주에 영향을 줄 수 있다는 기대.</p></div>
+    <div><span class="mini-icon"><svg viewBox="0 0 24 24" fill="none"><path d="m4 4 7 1 9 9-6 6-9-9-1-7Z" stroke="currentColor" stroke-width="1.6"/><circle cx="8" cy="8" r="1.5" fill="currentColor"/></svg></span><h3>이름·밈 연상</h3><p>유사한 이름이나 키워드가 화제가 되어 실제 사업과 다른 종목까지 주목받는 현상.</p></div>
+    <div><span class="mini-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M3 17 8 12l4 4 8-10M15 6h5v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3>기대와 실망</h3><p>기술·정치 이슈의 불확실성이 커지면 앞선 급등이 급락으로 뒤집히기도 합니다.</p></div>
+  </div>
+</section>
+<footer><div><strong>국장반응실</strong> <span class="credit">제작 원화채굴중인 로로</span></div><p>언론에서 보도한 실제 과거 사례를 선별했습니다. 데이터는 전 종목의 원시 시세나 실시간 예측값이 아니며, 각 수치의 시점과 기간은 다릅니다. 뉴스와 주가의 동시 발생은 인과관계를 증명하지 않습니다. 투자 추천·매매 신호가 아닙니다.</p><span>사례 확인 기준: 2026.12.23</span></footer>
+</main>
+<div id="toast" class="toast" role="status" hidden></div>
+<script src="app.js"></script>
+</body></html>
